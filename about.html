@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Sweet Crumbs Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Sweet Crumbs</a>
+    <button id="menu-btn" class="btn-small" aria-expanded="false" aria-controls="nav-list">Menu</button>
+    <nav aria-label="Main">
+      <ul id="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="theme-btn" class="btn-small" type="button">Dark mode</button>
+  </header>
+  <main>
+    <section>
+      <h1>Our story</h1>
+      <p>We started in a home kitchen in 2018 with one oven and a sourdough starter named Biscuit. Today we bake for hundreds of neighbours every week.</p>
+      <p>Read the <a href="https://en.wikipedia.org/wiki/Sourdough" target="_blank" rel="noopener">history of sourdough</a> to see why we love it.</p>
+    </section>
+    <section>
+      <h2>Opening hours</h2>
+      <div class="table-wrap">
+      <table>
+        <caption>Weekly opening hours</caption>
+        <thead><tr><th>Day</th><th>Opens</th><th>Closes</th></tr></thead>
+        <tbody>
+          <tr><td>Monday to Friday</td><td>8:00 AM</td><td>9:00 PM</td></tr>
+          <tr><td>Saturday</td><td>9:00 AM</td><td>11:00 PM</td></tr>
+          <tr><td>Sunday</td><td>10:00 AM</td><td>6:00 PM</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Sweet Crumbs Bakery, Rawalpindi.</p>
+    <p><a href="https://unsplash.com" target="_blank" rel="noopener">Photo ideas on Unsplash</a></p>
+  </footer>
+  <button id="top-btn" class="btn-small" type="button" hidden>Back to top</button>
+</body>
+</html>
