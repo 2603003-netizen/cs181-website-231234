@@ -118,3 +118,8 @@ input:focus, select:focus, textarea:focus, button:focus { outline: 3px solid var
   nav > ul, nav > ul.open { display: flex; flex-direction: row; gap: 1.5rem; }
   .grid { grid-template-columns: repeat(3, 1fr); }
 }
+/* Highlight current page */
+nav a[aria-current="page"] {
+    font-weight: bold;
+    text-decoration: underline;
+}
