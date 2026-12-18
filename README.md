@@ -2,7 +2,7 @@
 
 - **Name:** Minahal  **Roll number:** 2603003  **Section:** BSCS-1A
 - **Topic:** A local bakery website. It shows the menu, story, opening hours and a contact form.
-- **Live site:** https://YOUR-USERNAME.github.io/cs181-website-231234/
+- **Live site:** https://2603003-netizen.github.io/cs181-website-231234/
 
 ## Features
 - Semantic multi-page HTML5, table, lists, fragment link (Week 9-10)
