@@ -1,8 +1,8 @@
 [
-  {"id":1,"name":"Sourdough Loaf","category":"bread","price":450,"image":"images/sourdough.svg","description":"Slow-fermented for 24 hours with a crisp crust."},
-  {"id":2,"name":"Butter Croissant","category":"bread","price":220,"image":"images/croissant.svg","description":"Flaky layers made with real butter."},
-  {"id":3,"name":"Berry Cheesecake","category":"dessert","price":650,"image":"images/cheesecake.svg","description":"Creamy baked cheesecake with a berry sauce."},
-  {"id":4,"name":"Fudge Brownie","category":"dessert","price":300,"image":"images/brownie.svg","description":"Dense chocolate brownie with walnuts."},
-  {"id":5,"name":"Masala Chai","category":"drink","price":180,"image":"images/chaitea.svg","description":"Brewed with cardamom, ginger and fresh milk."},
-  {"id":6,"name":"Cappuccino","category":"drink","price":350,"image":"images/cappuccino.svg","description":"Double espresso with silky steamed milk."}
+  {"id":1,"name":"Sourdough Loaf","category":"bread","price":450,"image":"images/sourdought.jpg","description":"Slow-fermented for 24 hours with a crisp crust."},
+  {"id":2,"name":"Butter Croissant","category":"bread","price":220,"image":"images/croissant.jpg","description":"Flaky layers made with real butter."},
+  {"id":3,"name":"Berry Cheesecake","category":"dessert","price":650,"image":"images/cheesecake.jpg","description":"Creamy baked cheesecake with a berry sauce."},
+  {"id":4,"name":"Fudge Brownie","category":"dessert","price":300,"image":"images/brownie.jpg","description":"Dense chocolate brownie with walnuts."},
+  {"id":5,"name":"Masala Chai","category":"drink","price":180,"image":"images/chaitea.jpg","description":"Brewed with cardamom, ginger and fresh milk."},
+  {"id":6,"name":"Cappuccino","category":"drink","price":350,"image":"images/cappuccino.jpg","description":"Double espresso with silky steamed milk."}
 ]
