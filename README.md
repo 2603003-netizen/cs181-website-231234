@@ -15,7 +15,23 @@
 Chrome and Firefox, plus DevTools device mode at 360px.
 
 ## Screenshots
-(add desktop, mobile and W3C validator screenshots here)
+### Website Screenshots
+
+**Desktop Menu**
+![Desktop Menu](screenshot/desktop-menu.png)
+
+**Mobile Menu**
+![Mobile Menu](screenshot/mobile-menu.jpeg)
+
+**HTML Validation**
+
+![Home Validation](screenshot/validator-home.png)
+
+![About Validation](screenshot/validator-about.png)
+
+![Gallery Validation](screenshot/validator-gallery.png)
+
+![Contact Validation](screenshot/validator-contact.png)
 
 ## Credits
 - Fonts: Google Fonts (Fraunces, Poppins). Images: SVG artwork generated for this project.
